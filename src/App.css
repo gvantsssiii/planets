@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #070724;
+    color: #ffffff;
+    position: relative;
+}
+
+.home {
+    text-align: center;
+    padding: 150px 2rem 0 2rem; 
+    color: #ffffff;
+}
+
+.home h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.home p {
+    font-size: 1.2rem;
+    color: #d8d8d8;
+    line-height: 1.5;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background-color: #070724;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.header nav a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.header nav a:hover {
+    color: #419ebb;
+}
+
+.planet-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.planet-image {
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    top: 150px; 
+    left: 335px;
+}
+
+.planet-image img {
+    width: 100%;
+    height: 100%;
+}
+
+.planet-details {
+    position: absolute;
+    width: 350px;
+    top: 180px; 
+    left: 950px; 
+}
+
+.planet-details h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.planet-details p {
+    line-height: 1.5;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.planet-details a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.planet-details a:hover {
+    text-decoration: underline;
+}
+
+.planet-stats {
+    position: absolute;
+    top: 500px; 
+    left: 300px; 
+    display: flex;
+    gap: 1rem;
+}
+
+.stat-box {
+    width: 255px;
+    height: 128px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 0.5rem;
+    text-align: center;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stat-box p:first-child {
+    font-size: 0.75rem;
+    opacity: 0.8;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.stat-box p:last-child {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+}
