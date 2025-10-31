@@ -1,8 +1,8 @@
 import React from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Header from "./components/Header"
-import Home from "./pages/Home"
-import PlanetPage from "./pages/PlanetPage"
+import Home from "./Pages/Home"
+import PlanetPage from "./Pages/Planetpage"
 import "./App.css"
 
 function App() {
@@ -13,8 +13,8 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/planet/:name" element={<PlanetPage />} />
       </Routes>
-    </BrowserRouter>
+      </BrowserRouter>
   )
 }
 
-export default App;
+export default App
